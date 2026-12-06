@@ -352,14 +352,15 @@ else:
 
     st.subheader(f"Performance: {performance}")
 
-
-    # Restart quiz
+# Restart quiz
 
     if st.button("Restart Quiz"):
 
-        st.session_state.started = False st.session_state.finished = False
+        st.session_state.started = False
 
-     st.session_state.question_index = 0
+        st.session_state.finished = False
+
+        st.session_state.question_index = 0
 
         st.session_state.score = 0
 
