@@ -2,6 +2,7 @@
 import streamlit as st
 
 st.set_page_config(page_title="Python Quiz Application")
+st.write("deployed by  -Hari")
 
 # Questions
 questions = [
