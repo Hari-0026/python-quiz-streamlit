@@ -4,7 +4,7 @@ import streamlit as st
 st.set_page_config(
     page_title="Python Quiz Application",
     page_icon="🧠",
-    st.write("Deployed by -Hari")
+    st.write("Deployed by - Hari"),
     layout="centered"
     
 )
