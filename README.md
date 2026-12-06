@@ -1,4 +1,4 @@
-Python Quiz Application – Streamlit Demo
+# 🧠 PYTHON QUIZ APPLICATION – STREAMLIT DEMO
 
 About
 
