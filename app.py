@@ -7,7 +7,7 @@ st.set_page_config(
     layout="centered"
     
 )
-st.markdown(":small[Deployed by -Hari.]")
+st.subheader("Deployed by -Hari")
 
 # Interface design
 
